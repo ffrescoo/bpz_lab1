@@ -1,0 +1,14 @@
+C:\Users\dvd56\source\repos\haming\haming\bin\Debug\net8.0\haming.exe
+C:\Users\dvd56\source\repos\haming\haming\bin\Debug\net8.0\haming.deps.json
+C:\Users\dvd56\source\repos\haming\haming\bin\Debug\net8.0\haming.runtimeconfig.json
+C:\Users\dvd56\source\repos\haming\haming\bin\Debug\net8.0\haming.dll
+C:\Users\dvd56\source\repos\haming\haming\bin\Debug\net8.0\haming.pdb
+C:\Users\dvd56\source\repos\haming\haming\obj\Debug\net8.0\haming.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dvd56\source\repos\haming\haming\obj\Debug\net8.0\haming.AssemblyInfoInputs.cache
+C:\Users\dvd56\source\repos\haming\haming\obj\Debug\net8.0\haming.AssemblyInfo.cs
+C:\Users\dvd56\source\repos\haming\haming\obj\Debug\net8.0\haming.csproj.CoreCompileInputs.cache
+C:\Users\dvd56\source\repos\haming\haming\obj\Debug\net8.0\haming.dll
+C:\Users\dvd56\source\repos\haming\haming\obj\Debug\net8.0\refint\haming.dll
+C:\Users\dvd56\source\repos\haming\haming\obj\Debug\net8.0\haming.pdb
+C:\Users\dvd56\source\repos\haming\haming\obj\Debug\net8.0\haming.genruntimeconfig.cache
+C:\Users\dvd56\source\repos\haming\haming\obj\Debug\net8.0\ref\haming.dll
